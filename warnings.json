@@ -1,0 +1,104 @@
+{
+ "source": "Seewarndienst Emden / BSH, Nautische Warnnachrichten Nordsee",
+ "url": "https://www2.bsh.de/aktdat/nwn/nwn-nord.pdf",
+ "updated": "040515 utc nov 26",
+ "warnings": [
+  {
+   "number": 649,
+   "issued": "021225 utc dez 26",
+   "kind": "navtex",
+   "region": "deutsche bucht.suedlich vtg terschelling german bight western approach",
+   "text": "unterwasserarbeiten durch ms 'osv genesis', rz 'eavg' entlang der verbindungslinie 54-04,8n 006-12,4e und 54-05,9n 006-56,0e und bei position 53-57,2n 007-11,9e sicherheitsabstand von 500 m erforderlich.",
+   "positions": [
+    [
+     54.08,
+     6.20667
+    ],
+    [
+     54.09833,
+     6.93333
+    ],
+    [
+     53.95333,
+     7.19833
+    ]
+   ]
+  },
+  {
+   "number": 643,
+   "issued": "290540 utc nov 26",
+   "kind": "navtex",
+   "region": "deutsche bucht",
+   "text": "wechsel der funkkanaele 'german bight traffic' am 01 dezember 0000 lt von kanal 79 auf 87 von kanal 80 auf 88.",
+   "positions": []
+  },
+  {
+   "number": 637,
+   "issued": "241530 utc nov 26",
+   "kind": "navtex",
+   "region": "ostfriesische inseln. spiekeroog",
+   "text": "leuchttonne 'otzumer balje' nach 53-48,52n  007-36,51e verlegt.",
+   "positions": [
+    [
+     53.80867,
+     7.6085
+    ]
+   ]
+  },
+  {
+   "number": 636,
+   "issued": "241500 utc nov 26",
+   "kind": "navtex",
+   "region": "deutsche bucht. nordschillgrund",
+   "text": "messstation ausgelegt auf 55-26,71n 005-48,08e gekennzeichnet mit 4 gelben leuchtspierentonnen blz.(5)g.20s 500 meter abstand erforderlich.",
+   "positions": [
+    [
+     55.44517,
+     5.80133
+    ]
+   ]
+  },
+  {
+   "number": 626,
+   "issued": "171725 utc nov 26",
+   "kind": "navtex",
+   "region": "vtg terschelling-german bight",
+   "text": "leuchttonne 'borkumriff'  53-47n 006-22e verloescht.",
+   "positions": [
+    [
+     53.78333,
+     6.36667
+    ]
+   ]
+  },
+  {
+   "number": 604,
+   "issued": "290540 utc okt 26",
+   "kind": "navtex",
+   "region": "deutsche bucht. noerdlich offshore windpark 'deutsche bucht'",
+   "text": "munitionsfunde auf position: 54-19,2n  005-44,2e ankern und fischen im umkreis von 500 metern ist untersagt.",
+   "positions": [
+    [
+     54.32,
+     5.73667
+    ]
+   ]
+  },
+  {
+   "number": null,
+   "issued": null,
+   "kind": "national",
+   "region": "nordfriesische inseln",
+   "text": "ansteuerungstonne 'vortrapptief' verloescht.",
+   "positions": []
+  },
+  {
+   "number": null,
+   "issued": null,
+   "kind": "national",
+   "region": "north frisian islands",
+   "text": "light buoy 'vortrapptief' unlit.",
+   "positions": []
+  }
+ ]
+}
