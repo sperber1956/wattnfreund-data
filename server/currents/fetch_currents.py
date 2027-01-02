@@ -21,6 +21,10 @@ import re
 import sys
 import tempfile
 import urllib.request
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "common"))
+from copernicus import published  # noqa: E402
 
 # Ausschnitte: (Datei, Süd, Nord, West, Ost, jeder n-te Gitterpunkt)
 #   currents.json       Ems bis Jade, Festland bis nördlich der Inseln, bis Helgoland (volle Auflösung ≈ 0,9 km)
@@ -35,6 +39,7 @@ LON_MIN, LON_MAX = 6.40, 8.20
 HOURS_BACK, HOURS_AHEAD = 3, 72
 
 BSH_DIR = "ftp://ftp.bsh.de/Stroemungsvorhersagen/grib2/Nordsee/"
+COPERNICUS_PRODUCT = "NWSHELF_ANALYSISFORECAST_PHY_004_013"
 COPERNICUS_DATASET = "cmems_mod_nws_phy-cur_anfc_1.5km-2D_PT1H-i"
 
 
@@ -119,6 +124,8 @@ def from_bsh(boxes):
         out[name] = {
             "source": f"BSH Strömungsvorhersage Deutsche Bucht, Lauf {run}",
             "provider": "BSH",
+            # Alter der Vorhersage (#913); "generated" ist nur die Zeit des Ladelaufs
+            "run": dt.datetime.strptime(run, "%Y%m%d%H").strftime("%Y-%m-%dT%H:%MZ"),
             "generated": now.isoformat(),
             "lat0": lat0 + rows[0] * dlat, "dlat": dlat * step, "nlat": len(rows),
             "lon0": lon0 + cols[0] * dlon, "dlon": dlon * step, "nlon": len(cols),
@@ -154,6 +161,7 @@ def from_copernicus(la_min=LAT_MIN, la_max=LAT_MAX, lo_min=LON_MIN, lo_max=LON_M
     return {
         "source": "Copernicus Marine Service, " + COPERNICUS_DATASET,
         "provider": "COPERNICUS",
+        "published": published(COPERNICUS_PRODUCT, COPERNICUS_DATASET),   # den Modelllauf nennt Copernicus nicht (#913)
         "generated": now.isoformat(),
         "lat0": float(lats[0]), "dlat": float(lats[1] - lats[0]), "nlat": int(len(lats)),
         "lon0": float(lons[0]), "dlon": float(lons[1] - lons[0]), "nlon": int(len(lons)),

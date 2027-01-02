@@ -19,12 +19,17 @@ import json
 import math
 import sys
 import tempfile
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "common"))
+from copernicus import published  # noqa: E402
 
 LAT_MIN, LAT_MAX = 41.3, 44.5
 LON_MIN, LON_MAX = 3.0, 12.0   # #651: bis Argentario und Giglio mit Reserve (vorher 10,0)
 STEP_GRID = 2
 STEP_HOURS = 3
 HOURS_AHEAD = 48
+PRODUCT = "MEDSEA_ANALYSISFORECAST_WAV_006_017"
 DATASET = "cmems_mod_med_wav_anfc_4.2km_PT1H-i"
 VARS = {"swh": "VHM0", "swell": "VHM0_SW1", "swellDir": "VMDR_SW1"}
 
@@ -58,7 +63,9 @@ def main(out_path):
         data["swellDir"].append(field("swellDir", t, 0))
     payload = {
         "source": "Copernicus Marine MEDWAM",
+        # Beginn des Ausschnitts, nicht der Modelllauf: Den nennt Copernicus nicht. Bleibt für ältere App-Versionen (#913)
         "run": start.strftime("%Y-%m-%dT%H:%MZ"),
+        "published": published(PRODUCT, DATASET),
         "lat0": round(float(lats[0]), 6), "dlat": round(float(lats[1] - lats[0]), 6), "nlat": len(lats),
         "lon0": round(float(lons[0]), 6), "dlon": round(float(lons[1] - lons[0]), 6), "nlon": len(lons),
         "times": times, **data,

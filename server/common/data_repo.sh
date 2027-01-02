@@ -9,8 +9,8 @@
 set -euo pipefail
 export GIT_TERMINAL_PROMPT=0
 
-# Nur Dateien, die das Alter ihrer Werte selbst nennen. Bei Wind, Regen und Seegang zählt die App ab dem Herunterladen (#913): Eine alte Datei
-# gälte dort als frisch. Fehlt sie, behält die App ihre letzte mit dem richtigen Alter
+# Nur Dateien, die das Alter ihrer Werte selbst nennen. Bei Wind, Regen und Seegang zählen App-Versionen vor #913 ab dem Herunterladen: Eine
+# alte Datei gälte dort als frisch. Fehlt sie, behält die App ihre letzte mit dem richtigen Alter. Erweitern, wenn alle Geräte die neue Version haben
 KEEP="water_dmi.json"
 
 valid() { [ -s "$1" ] && python3 -c 'import json, sys; json.load(open(sys.argv[1], encoding="utf-8"))' "$1" 2>/dev/null; }
