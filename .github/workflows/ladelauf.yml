@@ -1,7 +1,7 @@
 # Lädt Vorhersagen und Warnungen amtlicher Dienste und legt sie als JSON auf den Zweig main. Erzeugt, nicht von Hand ändern.
 #
 # Angestoßen jede Stunde, geladen nur, wenn die Dateien auf main älter als 2,5 Stunden sind: GitHub lässt geplante Läufe aus oder startet sie spät.
-# Secrets: COPERNICUSMARINE_SERVICE_USERNAME, COPERNICUSMARINE_SERVICE_PASSWORD. Ohne sie lädt der geplante Lauf nichts.
+# Secrets: COPERNICUSMARINE_SERVICE_USERNAME, COPERNICUSMARINE_SERVICE_PASSWORD. Der geplante Lauf lädt nur, wenn die Variable LADELAUF auf „an“ steht.
 name: Ladelauf
 
 on:
@@ -29,10 +29,10 @@ jobs:
         id: stand
         env:
           GH_TOKEN: ${{ github.token }}
-          ZUGANG: ${{ secrets.COPERNICUSMARINE_SERVICE_USERNAME }}
+          LADELAUF: ${{ vars.LADELAUF }}
         run: |
           if [ "${{ github.event_name }}" = workflow_dispatch ]; then echo "laden=ja" >> "$GITHUB_OUTPUT"; exit 0; fi
-          if [ -z "$ZUGANG" ]; then echo "::notice::Copernicus-Zugang fehlt, es wird nichts geladen"; exit 0; fi
+          if [ "$LADELAUF" != an ]; then echo "::notice::Ladelauf ist ausgeschaltet (Variable LADELAUF)"; exit 0; fi
           STAND=$(gh api "repos/${{ github.repository }}/commits/main" --jq .commit.committer.date)
           ALTER=$(( ($(date +%s) - $(date -d "$STAND" +%s)) / 60 ))
           echo "Daten sind $ALTER min alt"
