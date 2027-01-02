@@ -1,0 +1,131 @@
+# Lädt Vorhersagen und Warnungen amtlicher Dienste und legt sie als JSON auf den Zweig main. Erzeugt, nicht von Hand ändern.
+#
+# Angestoßen jede Stunde, geladen nur, wenn die Dateien auf main älter als 2,5 Stunden sind: GitHub lässt geplante Läufe aus oder startet sie spät.
+# Secrets: COPERNICUSMARINE_SERVICE_USERNAME, COPERNICUSMARINE_SERVICE_PASSWORD. Ohne sie lädt der geplante Lauf nichts.
+name: Ladelauf
+
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+    inputs:
+      probe:
+        description: "Nur laden und prüfen, nichts veröffentlichen"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ladelauf
+
+jobs:
+  laden:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Muss geladen werden?
+        id: stand
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ZUGANG: ${{ secrets.COPERNICUSMARINE_SERVICE_USERNAME }}
+        run: |
+          if [ "${{ github.event_name }}" = workflow_dispatch ]; then echo "laden=ja" >> "$GITHUB_OUTPUT"; exit 0; fi
+          if [ -z "$ZUGANG" ]; then echo "::notice::Copernicus-Zugang fehlt, es wird nichts geladen"; exit 0; fi
+          STAND=$(gh api "repos/${{ github.repository }}/commits/main" --jq .commit.committer.date)
+          ALTER=$(( ($(date +%s) - $(date -d "$STAND" +%s)) / 60 ))
+          echo "Daten sind $ALTER min alt"
+          if [ "$ALTER" -ge 150 ]; then echo "laden=ja" >> "$GITHUB_OUTPUT"; fi
+
+      - uses: actions/checkout@v7
+        if: steps.stand.outputs.laden == 'ja'
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@v7
+        if: steps.stand.outputs.laden == 'ja'
+        with:
+          python-version: "3.12"
+
+      - name: Strömung laden (BSH, sonst Copernicus)
+        if: steps.stand.outputs.laden == 'ja'
+        env:
+          COPERNICUSMARINE_SERVICE_USERNAME: ${{ secrets.COPERNICUSMARINE_SERVICE_USERNAME }}
+          COPERNICUSMARINE_SERVICE_PASSWORD: ${{ secrets.COPERNICUSMARINE_SERVICE_PASSWORD }}
+        run: |
+          pip install -r server/currents/requirements.txt
+          mkdir -p out
+          python server/currents/fetch_currents.py out/currents.json
+
+      - name: Seegang laden (DWD CWAM)
+        if: steps.stand.outputs.laden == 'ja'
+        run: |
+          pip install -r server/waves/requirements.txt
+          python server/waves/fetch_waves.py out/waves.json
+
+      - name: Seegang Europa laden (DWD EWAM)
+        if: steps.stand.outputs.laden == 'ja'
+        # Ausfall stört die übrigen Dateien nicht; dann bleibt die zuletzt veröffentlichte Datei (jeder Lauf reicht 78 h)
+        env:
+          REPO: ${{ github.repository }}
+        run: |
+          timeout 600 python server/waves/fetch_waves_eu.py out/waves_eu.json || {
+            echo "::warning::Seegang Europa nicht verfügbar, alte Datei bleibt"
+            curl -fsS --retry 2 -o out/waves_eu.json "https://raw.githubusercontent.com/${REPO}/main/waves_eu.json" || rm -f out/waves_eu.json
+          }
+
+      - name: Seegang Mittelmeer laden (Copernicus MEDWAM)
+        if: steps.stand.outputs.laden == 'ja'
+        # ohne Mittelmeer trotzdem veröffentlichen – die App behält dann ihre letzte Datei
+        env:
+          COPERNICUSMARINE_SERVICE_USERNAME: ${{ secrets.COPERNICUSMARINE_SERVICE_USERNAME }}
+          COPERNICUSMARINE_SERVICE_PASSWORD: ${{ secrets.COPERNICUSMARINE_SERVICE_PASSWORD }}
+        run: |
+          python server/waves/fetch_waves_med.py out/waves_med.json || echo "::warning::Seegang Mittelmeer nicht verfügbar"
+
+      - name: Wasserstände laden (DMI)
+        if: steps.stand.outputs.laden == 'ja'
+        # Ausfall stört die übrigen Dateien nicht. Die vorige Datei geht mit hinein: Ein Punkt ohne neue Werte behält seine alten mit ihrem Alter.
+        # Ist sie nicht zu bekommen oder schlägt das Laden fehl, holt der letzte Schritt sie aus dem Daten-Repo
+        env:
+          REPO: ${{ github.repository }}
+        run: |
+          OLD="$RUNNER_TEMP/water_dmi.json"
+          bash server/common/data_repo.sh previous "https://raw.githubusercontent.com/${REPO}/main" "https://github.com/${REPO}.git" water_dmi.json "$OLD" \
+            && timeout 600 python server/water/fetch_dmi.py out/water_dmi.json "$OLD" || {
+            echo "::warning::Wasserstände DMI nicht verfügbar, alte Datei bleibt"
+            rm -f out/water_dmi.json
+          }
+
+      - name: Windfeld laden (DWD ICON-EU)
+        if: steps.stand.outputs.laden == 'ja'
+        # ohne Windfeld trotzdem veröffentlichen – die App behält dann ihre letzte Datei
+        run: |
+          pip install -r server/wind/requirements.txt
+          python server/wind/fetch_wind.py out/wind.json || echo "::warning::Windfeld nicht verfügbar"
+          # eigenes kleines Feld fürs Mittelmeer (Provence, Côte d'Azur, Korsika)
+          python server/wind/fetch_wind.py out/wind_med.json 41.25,44.5,3.0,12.0 || echo "::warning::Windfeld Mittelmeer nicht verfügbar"
+
+      - name: Regenfeld laden (DWD ICON-EU)
+        if: steps.stand.outputs.laden == 'ja'
+        run: |
+          python server/rain/fetch_rain.py out/rain.json || echo "::warning::Regenfeld nicht verfügbar"
+          python server/rain/fetch_rain.py out/rain_med.json 41.25,44.5,3.0,12.0 || echo "::warning::Regenfeld Mittelmeer nicht verfügbar"
+
+      - name: Nautische Warnnachrichten laden
+        if: steps.stand.outputs.laden == 'ja'
+        run: |
+          pip install -r server/warnings/requirements.txt
+          python server/warnings/fetch_warnings.py out/warnings.json
+
+      - name: Veröffentlichen
+        if: steps.stand.outputs.laden == 'ja' && !inputs.probe
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          bash server/common/data_repo.sh publish out "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}.git"
+
+      - name: Ergebnis der Probe
+        if: steps.stand.outputs.laden == 'ja' && inputs.probe
+        run: ls -l out

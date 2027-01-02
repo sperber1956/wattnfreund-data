@@ -1,0 +1,2660 @@
+{
+ "fragen": {
+  "dmi_augustenborg": [
+   54.946,
+   9.84
+  ],
+  "dmi_borhaug": [
+   58.075,
+   6.542
+  ],
+  "dmi_domsten": [
+   56.112,
+   12.604
+  ],
+  "dmi_edshultshall": [
+   58.075,
+   11.458
+  ],
+  "dmi_ellos": [
+   58.175,
+   11.375
+  ],
+  "dmi_figeholm": [
+   57.325,
+   16.625
+  ],
+  "dmi_fiskebackskil": [
+   58.275,
+   11.458
+  ],
+  "dmi_glommen": [
+   56.929,
+   12.34
+  ],
+  "dmi_grebbestad": [
+   58.625,
+   11.208
+  ],
+  "dmi_hanstholm": [
+   57.125,
+   8.542
+  ],
+  "dmi_hyppeln": [
+   57.775,
+   11.708
+  ],
+  "dmi_jyllingenord": [
+   55.762,
+   12.076
+  ],
+  "dmi_kongsdal": [
+   56.696,
+   10.076
+  ],
+  "dmi_koster": [
+   58.825,
+   11.125
+  ],
+  "dmi_kungshamn": [
+   58.325,
+   11.292
+  ],
+  "dmi_lergrav": [
+   54.754,
+   11.868
+  ],
+  "dmi_lerhamn": [
+   56.254,
+   12.507
+  ],
+  "dmi_lickershamn": [
+   57.825,
+   18.459
+  ],
+  "dmi_lokanabben": [
+   56.075,
+   15.542
+  ],
+  "dmi_malmon": [
+   58.325,
+   11.292
+  ],
+  "dmi_nakskov": [
+   54.829,
+   11.104
+  ],
+  "dmi_nyhamn": [
+   56.246,
+   12.52
+  ],
+  "dmi_puck": [
+   54.725,
+   18.459
+  ],
+  "dmi_randers": [
+   56.462,
+   10.076
+  ],
+  "dmi_roro": [
+   57.775,
+   11.708
+  ],
+  "dmi_salto": [
+   56.125,
+   15.459
+  ],
+  "dmi_skarhamn": [
+   57.975,
+   11.458
+  ],
+  "dmi_skjaerhalden": [
+   59.025,
+   10.958
+  ],
+  "dmi_slite": [
+   57.675,
+   18.875
+  ],
+  "dmi_soenderby": [
+   55.721,
+   12.034
+  ],
+  "dmi_stenshamn": [
+   56.025,
+   15.709
+  ],
+  "dmi_stromstad": [
+   58.925,
+   10.958
+  ],
+  "dmi_taeroe": [
+   54.971,
+   12.09
+  ],
+  "dmi_tanumstrand": [
+   58.625,
+   11.208
+  ],
+  "dmi_thorsminde": [
+   56.375,
+   8.042
+  ],
+  "dmi_torhamn": [
+   56.075,
+   15.875
+  ],
+  "dmi_tvedestrand": [
+   58.575,
+   9.042
+  ],
+  "dmi_uggelhuse": [
+   56.479,
+   10.215
+  ],
+  "dmi_ungskar": [
+   56.025,
+   15.875
+  ]
+ },
+ "kartverket": [
+  "dmi_aga",
+  "dmi_floro",
+  "dmi_jondal",
+  "dmi_kinsarvik",
+  "dmi_leirvik",
+  "dmi_lykling",
+  "dmi_maloy",
+  "dmi_norheimsund",
+  "dmi_odda",
+  "dmi_oygarden",
+  "dmi_selje",
+  "dmi_silda",
+  "dmi_solund"
+ ],
+ "luecken": [
+  "dmi_docksta",
+  "dmi_drobak",
+  "dmi_halden",
+  "dmi_harnosand",
+  "dmi_henan",
+  "dmi_johteenpooki",
+  "dmi_juniskar",
+  "dmi_karingsund",
+  "dmi_kokar",
+  "dmi_korpostrom",
+  "dmi_meritulli",
+  "dmi_naantali",
+  "dmi_nida",
+  "dmi_norrfallsviken",
+  "dmi_ornskoldsvik",
+  "dmi_oslo",
+  "dmi_pargas",
+  "dmi_pensar",
+  "dmi_puttes",
+  "dmi_rauma",
+  "dmi_rumar",
+  "dmi_saaribaari",
+  "dmi_sandefjord",
+  "dmi_sattmark",
+  "dmi_sundsvall",
+  "dmi_triigi",
+  "dmi_utoe",
+  "dmi_vindon",
+  "dmi_wifsta"
+ ],
+ "punkte": {
+  "dmi_aabenraa": [
+   55.06,
+   9.56
+  ],
+  "dmi_aalabodarna": [
+   55.937,
+   12.77
+  ],
+  "dmi_aalbaek": [
+   57.59,
+   10.445
+  ],
+  "dmi_aalborg": [
+   57.0512,
+   9.927
+  ],
+  "dmi_aarhus": [
+   56.137,
+   10.228
+  ],
+  "dmi_aarhusnord": [
+   56.172,
+   10.245
+  ],
+  "dmi_aaroe": [
+   55.2765,
+   9.7245
+  ],
+  "dmi_aaroesund": [
+   55.2765,
+   9.7245
+  ],
+  "dmi_abbekas": [
+   55.385,
+   13.62
+  ],
+  "dmi_abruka": [
+   58.199,
+   22.513
+  ],
+  "dmi_aegna": [
+   59.575,
+   24.71
+  ],
+  "dmi_aeroeskoebing": [
+   54.91,
+   10.425
+  ],
+  "dmi_aga": [
+   60.354,
+   6.662
+  ],
+  "dmi_agernaes": [
+   55.2,
+   9.84
+  ],
+  "dmi_agersoe": [
+   55.2085,
+   11.216
+  ],
+  "dmi_agger": [
+   56.7603,
+   8.284
+  ],
+  "dmi_ahus": [
+   55.934,
+   14.4
+  ],
+  "dmi_alliklepa": [
+   59.285,
+   23.745
+  ],
+  "dmi_allinge": [
+   55.3,
+   14.82
+  ],
+  "dmi_amtoft": [
+   57.0005,
+   8.948
+  ],
+  "dmi_angelholm": [
+   56.2725,
+   12.815
+  ],
+  "dmi_anholt": [
+   56.72,
+   11.4
+  ],
+  "dmi_arendal": [
+   58.4,
+   8.83
+  ],
+  "dmi_arendalsf": [
+   58.4,
+   8.83
+  ],
+  "dmi_arholmaost": [
+   59.9,
+   19.26
+  ],
+  "dmi_arild": [
+   56.2763,
+   12.576
+  ],
+  "dmi_arkosund": [
+   58.455,
+   17.43
+  ],
+  "dmi_asaa": [
+   57.14,
+   10.445
+  ],
+  "dmi_asgardstrand": [
+   59.35,
+   10.5375
+  ],
+  "dmi_askoe": [
+   54.879,
+   11.465
+  ],
+  "dmi_assens": [
+   55.255,
+   9.86
+  ],
+  "dmi_astol": [
+   57.9249,
+   11.5601
+  ],
+  "dmi_attrup": [
+   57.0203,
+   9.4479
+  ],
+  "dmi_augustenborg": [
+   54.943,
+   9.8666
+  ],
+  "dmi_baagoe": [
+   55.275,
+   9.835
+  ],
+  "dmi_bagenkop": [
+   54.755,
+   10.65
+  ],
+  "dmi_baggo": [
+   59.7561,
+   23.4864
+  ],
+  "dmi_bakkerne": [
+   54.982,
+   14.99
+  ],
+  "dmi_balka": [
+   55.02,
+   15.175
+  ],
+  "dmi_ballen": [
+   55.815,
+   10.67
+  ],
+  "dmi_ballenf": [
+   55.03,
+   10.47
+  ],
+  "dmi_baly": [
+   58.0,
+   7.15
+  ],
+  "dmi_bandholm": [
+   54.848,
+   11.5
+  ],
+  "dmi_baro": [
+   60.3049,
+   20.7381
+  ],
+  "dmi_barosund": [
+   59.7561,
+   23.4864
+  ],
+  "dmi_barsebaeck": [
+   55.7563,
+   12.88
+  ],
+  "dmi_bastad": [
+   56.442,
+   12.855
+  ],
+  "dmi_bergkvara": [
+   56.3792,
+   16.1255
+  ],
+  "dmi_bergo": [
+   62.93884,
+   21.15337
+  ],
+  "dmi_birkholm": [
+   54.925,
+   10.497
+  ],
+  "dmi_bisserup": [
+   55.178,
+   11.5
+  ],
+  "dmi_bjuroklubb": [
+   64.47,
+   21.62
+  ],
+  "dmi_blans": [
+   54.874,
+   11.446
+  ],
+  "dmi_boderne": [
+   54.99,
+   14.88
+  ],
+  "dmi_boegeskov": [
+   55.38,
+   12.43
+  ],
+  "dmi_boelsbro": [
+   55.483,
+   10.562
+  ],
+  "dmi_bogense": [
+   55.5726,
+   10.034
+  ],
+  "dmi_bogoe": [
+   54.9035,
+   12.051
+  ],
+  "dmi_bolaeren": [
+   59.198,
+   10.533
+  ],
+  "dmi_bonhamn": [
+   62.88,
+   18.48
+  ],
+  "dmi_bonnerup": [
+   56.543,
+   10.72
+  ],
+  "dmi_borhaug": [
+   58.06,
+   6.6
+  ],
+  "dmi_borstahusen": [
+   55.89,
+   12.792
+  ],
+  "dmi_bovallstrand": [
+   58.475,
+   11.24
+  ],
+  "dmi_brandsboel": [
+   55.0,
+   9.765
+  ],
+  "dmi_brannskar": [
+   60.0847,
+   21.9841
+  ],
+  "dmi_bregnoer": [
+   55.486,
+   10.585
+  ],
+  "dmi_brejning": [
+   55.684,
+   9.7
+  ],
+  "dmi_broendby": [
+   55.6,
+   12.44
+  ],
+  "dmi_bua": [
+   57.2445,
+   12.085
+  ],
+  "dmi_christiansoe": [
+   55.312,
+   15.183
+  ],
+  "dmi_dalaro": [
+   59.13,
+   18.43
+  ],
+  "dmi_darlowo": [
+   54.47,
+   16.35
+  ],
+  "dmi_degerby": [
+   60.0315,
+   20.3813
+  ],
+  "dmi_dirhami": [
+   59.236,
+   23.49
+  ],
+  "dmi_dockan": [
+   55.6215,
+   12.9866
+  ],
+  "dmi_docksta": [
+   63.0,
+   18.45
+  ],
+  "dmi_domsten": [
+   56.1172,
+   12.6
+  ],
+  "dmi_donso": [
+   57.615,
+   11.68
+  ],
+  "dmi_doverodde": [
+   56.719,
+   8.48
+  ],
+  "dmi_dragoer": [
+   55.594,
+   12.692
+  ],
+  "dmi_drejoeh": [
+   54.948,
+   10.457
+  ],
+  "dmi_drobak": [
+   59.66,
+   10.62
+  ],
+  "dmi_dronningborg": [
+   56.466,
+   10.082
+  ],
+  "dmi_dybvig": [
+   54.9365,
+   11.4385
+  ],
+  "dmi_dyreborg": [
+   55.069376,
+   10.229726
+  ],
+  "dmi_dziwnow": [
+   54.04,
+   14.71
+  ],
+  "dmi_ebeltoft": [
+   56.185,
+   10.605
+  ],
+  "dmi_edshultshall": [
+   58.1046,
+   11.4427
+  ],
+  "dmi_egaa": [
+   56.204,
+   10.318
+  ],
+  "dmi_eisma": [
+   59.59,
+   26.3
+  ],
+  "dmi_ejby": [
+   55.705,
+   11.825
+  ],
+  "dmi_ejerslev": [
+   56.922,
+   8.934
+  ],
+  "dmi_ekenabben": [
+   56.086,
+   15.628
+  ],
+  "dmi_ellos": [
+   58.1815,
+   11.4545
+  ],
+  "dmi_endelave": [
+   55.8,
+   10.125
+  ],
+  "dmi_esbjerg": [
+   55.47,
+   8.4
+  ],
+  "dmi_eskohamn": [
+   60.77,
+   17.37
+  ],
+  "dmi_espergaerde": [
+   55.9935,
+   12.576
+  ],
+  "dmi_faaborg": [
+   55.06,
+   10.23
+  ],
+  "dmi_faldsled": [
+   55.13,
+   10.113
+  ],
+  "dmi_falkenberg": [
+   56.856,
+   12.4365
+  ],
+  "dmi_falsterbokanal": [
+   55.4282,
+   12.9205
+  ],
+  "dmi_farjestaden": [
+   56.6223,
+   16.4006
+  ],
+  "dmi_farosund": [
+   57.96,
+   19.03
+  ],
+  "dmi_farsund": [
+   58.05,
+   6.82
+  ],
+  "dmi_faxelade": [
+   55.2,
+   12.18
+  ],
+  "dmi_fedhavnen": [
+   55.16,
+   12.075
+  ],
+  "dmi_fejan": [
+   59.739,
+   19.226
+  ],
+  "dmi_femoe": [
+   54.99,
+   11.478
+  ],
+  "dmi_figeholm": [
+   57.3594,
+   16.6157
+  ],
+  "dmi_fiskebackskil": [
+   58.25,
+   11.425
+  ],
+  "dmi_fjaderholmarna": [
+   59.38,
+   18.35
+  ],
+  "dmi_fjallbacka": [
+   58.59212,
+   11.21437
+  ],
+  "dmi_fjardlang": [
+   59.13,
+   18.43
+  ],
+  "dmi_fjellebroen": [
+   55.038,
+   10.375
+  ],
+  "dmi_fjordparken": [
+   57.0585,
+   9.874
+  ],
+  "dmi_flakfort": [
+   55.705,
+   12.715
+  ],
+  "dmi_floro": [
+   61.58,
+   4.95
+  ],
+  "dmi_forby": [
+   59.737,
+   22.9147
+  ],
+  "dmi_foto": [
+   57.6636,
+   11.6875
+  ],
+  "dmi_fredericia": [
+   55.55533,
+   9.75907
+  ],
+  "dmi_frederikshavn": [
+   57.462,
+   10.6
+  ],
+  "dmi_frederikssund": [
+   55.83,
+   12.05
+  ],
+  "dmi_frederiksvaerk": [
+   55.955,
+   11.99
+  ],
+  "dmi_fredrikstad": [
+   59.15,
+   10.85
+  ],
+  "dmi_fur": [
+   56.81,
+   9.065
+  ],
+  "dmi_furusund": [
+   59.6675,
+   18.944
+  ],
+  "dmi_fynshav": [
+   54.99,
+   10.01
+  ],
+  "dmi_gaabense": [
+   54.953,
+   11.905
+  ],
+  "dmi_galtabeck": [
+   57.0249,
+   12.2999
+  ],
+  "dmi_garderhoej": [
+   55.4,
+   12.36
+  ],
+  "dmi_garpahamnen": [
+   56.0947,
+   15.4781
+  ],
+  "dmi_gasgrund": [
+   60.0646,
+   24.9654
+  ],
+  "dmi_gashaga": [
+   59.38,
+   18.35
+  ],
+  "dmi_gasoren": [
+   64.65,
+   21.36
+  ],
+  "dmi_gdynia": [
+   54.53,
+   18.62
+  ],
+  "dmi_gedser": [
+   54.55,
+   11.935
+  ],
+  "dmi_gershoej": [
+   55.715,
+   11.99
+  ],
+  "dmi_gilleleje": [
+   56.136,
+   12.3125
+  ],
+  "dmi_gisseloere": [
+   55.672,
+   11.06
+  ],
+  "dmi_gjol": [
+   57.0485,
+   9.71
+  ],
+  "dmi_gkalvehave": [
+   54.9771,
+   12.141
+  ],
+  "dmi_glommen": [
+   56.9278,
+   12.3474
+  ],
+  "dmi_glyngoere": [
+   56.767,
+   8.8632
+  ],
+  "dmi_gorki": [
+   54.4,
+   18.78
+  ],
+  "dmi_gottskar": [
+   57.3864,
+   12.0241
+  ],
+  "dmi_graddo": [
+   59.739,
+   19.226
+  ],
+  "dmi_grebbestad": [
+   58.652,
+   11.18
+  ],
+  "dmi_grenaa": [
+   56.403,
+   10.94
+  ],
+  "dmi_greve": [
+   55.58,
+   12.37
+  ],
+  "dmi_grimstad": [
+   58.3,
+   8.66
+  ],
+  "dmi_grinda": [
+   59.45,
+   18.62
+  ],
+  "dmi_grisslehamn": [
+   60.1,
+   18.86
+  ],
+  "dmi_groenland": [
+   57.0512,
+   10.0617
+  ],
+  "dmi_gronhogen": [
+   56.2523,
+   16.3674
+  ],
+  "dmi_grotvik": [
+   56.634,
+   12.788
+  ],
+  "dmi_grundsund": [
+   58.212,
+   11.405
+  ],
+  "dmi_gudhjem": [
+   55.23,
+   15.0
+  ],
+  "dmi_gullholmen": [
+   58.19,
+   11.402
+  ],
+  "dmi_gullkrona": [
+   60.0781,
+   21.6904
+  ],
+  "dmi_gundestrup": [
+   55.785,
+   11.65
+  ],
+  "dmi_gyldendal": [
+   56.5769,
+   8.7086
+  ],
+  "dmi_haarboelle": [
+   54.886,
+   12.131
+  ],
+  "dmi_haderslev": [
+   55.2765,
+   9.7245
+  ],
+  "dmi_hadsund": [
+   56.7042,
+   10.101
+  ],
+  "dmi_hadsundfisk": [
+   56.7159,
+   10.1257
+  ],
+  "dmi_haikko": [
+   60.0588,
+   25.5775
+  ],
+  "dmi_halden": [
+   59.08,
+   11.2
+  ],
+  "dmi_hallevik": [
+   55.988,
+   14.688
+  ],
+  "dmi_halmstad": [
+   56.62,
+   12.7937
+  ],
+  "dmi_hals": [
+   56.987,
+   10.306
+  ],
+  "dmi_hamina": [
+   60.3456,
+   27.1461
+  ],
+  "dmi_hammerhavn": [
+   55.278,
+   14.738
+  ],
+  "dmi_hamnsundet": [
+   60.3765,
+   20.092
+  ],
+  "dmi_handbjerg": [
+   56.484,
+   8.705
+  ],
+  "dmi_hanko": [
+   59.737,
+   22.915
+  ],
+  "dmi_hankoe": [
+   59.2,
+   10.74
+  ],
+  "dmi_hano": [
+   56.012,
+   14.825
+  ],
+  "dmi_hanstholm": [
+   57.133,
+   8.592
+  ],
+  "dmi_harnosand": [
+   62.58,
+   17.98
+  ],
+  "dmi_hasle": [
+   55.19,
+   14.69
+  ],
+  "dmi_hasselosund": [
+   58.35812,
+   11.24039
+  ],
+  "dmi_haverslev": [
+   57.025,
+   9.405
+  ],
+  "dmi_havnsoe": [
+   55.76,
+   11.33
+  ],
+  "dmi_havstenssund": [
+   58.76405,
+   11.12025
+  ],
+  "dmi_hejlsminde": [
+   55.35,
+   9.73
+  ],
+  "dmi_hel": [
+   54.585,
+   18.79
+  ],
+  "dmi_helgeroa": [
+   58.946,
+   9.871
+  ],
+  "dmi_hellso": [
+   59.9506,
+   20.9211
+  ],
+  "dmi_helsingholm": [
+   60.035,
+   22.2498
+  ],
+  "dmi_helsingoer": [
+   56.03,
+   12.65
+  ],
+  "dmi_helsinki": [
+   60.06,
+   24.96
+  ],
+  "dmi_heltermaa": [
+   58.8676,
+   23.063
+  ],
+  "dmi_henan": [
+   58.2565,
+   11.64
+  ],
+  "dmi_herrang": [
+   60.16,
+   18.7
+  ],
+  "dmi_herrvik": [
+   57.41,
+   18.95
+  ],
+  "dmi_herslev": [
+   55.68,
+   11.98
+  ],
+  "dmi_hesnaes": [
+   54.822,
+   12.16
+  ],
+  "dmi_hestehoved": [
+   54.8304,
+   11.095
+  ],
+  "dmi_hirsholm": [
+   57.4815,
+   10.618
+  ],
+  "dmi_hirtshals": [
+   57.608,
+   9.962
+  ],
+  "dmi_hjarnoe": [
+   55.815,
+   10.09
+  ],
+  "dmi_hjortoe": [
+   54.978,
+   10.4735
+  ],
+  "dmi_hobro": [
+   56.6413,
+   9.8175
+  ],
+  "dmi_hoellet": [
+   56.66,
+   9.96
+  ],
+  "dmi_hoganas": [
+   56.1967,
+   12.5301
+  ],
+  "dmi_holbaekbl": [
+   55.73,
+   11.73
+  ],
+  "dmi_holbaekmarina": [
+   55.735,
+   11.76
+  ],
+  "dmi_horby": [
+   55.73,
+   11.71
+  ],
+  "dmi_hornbaek": [
+   56.1,
+   12.459
+  ],
+  "dmi_horsens": [
+   55.846,
+   9.96
+  ],
+  "dmi_horten": [
+   59.41,
+   10.52
+  ],
+  "dmi_horvik": [
+   56.04441,
+   14.76888
+  ],
+  "dmi_hou": [
+   57.0565,
+   10.43
+  ],
+  "dmi_houodder": [
+   55.918,
+   10.3
+  ],
+  "dmi_humlebaek": [
+   55.974,
+   12.56
+  ],
+  "dmi_humlum": [
+   56.5486,
+   8.58
+  ],
+  "dmi_hundested": [
+   55.992,
+   11.846
+  ],
+  "dmi_husaro": [
+   59.45,
+   18.75
+  ],
+  "dmi_hvalpsund": [
+   56.71,
+   9.185
+  ],
+  "dmi_hvidesande": [
+   55.9979,
+   8.1088
+  ],
+  "dmi_hvidovre": [
+   55.6,
+   12.5
+  ],
+  "dmi_hyppeln": [
+   57.7605,
+   11.6538
+  ],
+  "dmi_ingmarso": [
+   59.45,
+   18.75
+  ],
+  "dmi_ishoej": [
+   55.6,
+   12.4
+  ],
+  "dmi_isosaari": [
+   60.0646,
+   24.9654
+  ],
+  "dmi_jakobstad": [
+   63.72007,
+   22.68654
+  ],
+  "dmi_jarnas": [
+   63.42,
+   19.72
+  ],
+  "dmi_jastarnia": [
+   54.665,
+   18.68
+  ],
+  "dmi_jegindoe": [
+   56.6506,
+   8.6396
+  ],
+  "dmi_johteenpooki": [
+   65.0113,
+   25.43491
+  ],
+  "dmi_jondal": [
+   60.278,
+   6.238
+  ],
+  "dmi_juelsminde": [
+   55.715,
+   10.045
+  ],
+  "dmi_juniskar": [
+   62.29,
+   17.5
+  ],
+  "dmi_jurmo": [
+   59.8518,
+   21.4093
+  ],
+  "dmi_jussaro": [
+   59.7561,
+   23.4864
+  ],
+  "dmi_jyllingenord": [
+   55.762,
+   12.085
+  ],
+  "dmi_kaberneeme": [
+   59.62,
+   25.265
+  ],
+  "dmi_kakumae": [
+   59.51,
+   24.62
+  ],
+  "dmi_kalajoki": [
+   64.25315,
+   23.63338
+  ],
+  "dmi_kalmar": [
+   56.6223,
+   16.4006
+  ],
+  "dmi_kalovig": [
+   56.238,
+   10.365
+  ],
+  "dmi_kalundborg": [
+   55.672,
+   11.06
+  ],
+  "dmi_kalvehave": [
+   54.9935,
+   12.188
+  ],
+  "dmi_kantvik": [
+   60.0646,
+   24.9654
+  ],
+  "dmi_kappeli": [
+   59.737,
+   22.9147
+  ],
+  "dmi_kardla": [
+   59.03,
+   22.76
+  ],
+  "dmi_karingon": [
+   58.1121,
+   11.3849
+  ],
+  "dmi_karingsund": [
+   60.23226,
+   19.53155
+  ],
+  "dmi_karlshamn": [
+   56.125,
+   14.862
+  ],
+  "dmi_karon": [
+   56.103,
+   15.2845
+  ],
+  "dmi_karrebaek": [
+   55.17,
+   11.622
+  ],
+  "dmi_kaseberga": [
+   55.375,
+   14.065
+  ],
+  "dmi_kasmu": [
+   59.65,
+   25.925
+  ],
+  "dmi_kastrup": [
+   55.642,
+   12.67
+  ],
+  "dmi_kattvik": [
+   56.47,
+   12.765
+  ],
+  "dmi_kaunissaari": [
+   60.2713,
+   26.8864
+  ],
+  "dmi_kaunissaarisipoo": [
+   60.0588,
+   25.5775
+  ],
+  "dmi_keihassalmi": [
+   60.2713,
+   26.8864
+  ],
+  "dmi_kemi": [
+   65.59698,
+   24.47184
+  ],
+  "dmi_kerteminde": [
+   55.452,
+   10.69
+  ],
+  "dmi_kignaes": [
+   55.865,
+   12.02
+  ],
+  "dmi_kihnu": [
+   58.14,
+   24.05
+  ],
+  "dmi_kinsarvik": [
+   60.41,
+   6.667
+  ],
+  "dmi_kirjais": [
+   60.0908,
+   22.0697
+  ],
+  "dmi_kladesholmen": [
+   57.9436,
+   11.5124
+  ],
+  "dmi_klagshamn": [
+   55.5232,
+   12.875
+  ],
+  "dmi_klaipeda": [
+   55.735,
+   21.02
+  ],
+  "dmi_klint": [
+   55.965,
+   11.595
+  ],
+  "dmi_klinta": [
+   56.8871,
+   16.5148
+  ],
+  "dmi_klintebjerg": [
+   55.479,
+   10.462
+  ],
+  "dmi_klintehamn": [
+   57.373,
+   18.1424
+  ],
+  "dmi_klintholm": [
+   54.935,
+   12.465
+  ],
+  "dmi_knippla": [
+   57.7607,
+   11.6984
+  ],
+  "dmi_koebenhavn": [
+   55.725,
+   12.645
+  ],
+  "dmi_koege": [
+   55.47,
+   12.24
+  ],
+  "dmi_kokar": [
+   59.9423,
+   20.8847
+  ],
+  "dmi_kolding": [
+   55.5017,
+   9.61
+  ],
+  "dmi_kollund": [
+   54.8352,
+   9.451
+  ],
+  "dmi_kolobrzeg": [
+   54.22,
+   15.54
+  ],
+  "dmi_kongebro": [
+   55.515,
+   9.715
+  ],
+  "dmi_kongsdal": [
+   56.6845,
+   10.0735
+  ],
+  "dmi_korpostrom": [
+   60.1149,
+   21.6844
+  ],
+  "dmi_korsoer": [
+   55.31,
+   11.09
+  ],
+  "dmi_koster": [
+   58.8801,
+   11.08485
+  ],
+  "dmi_kotka": [
+   60.2713,
+   26.8864
+  ],
+  "dmi_kragenaes": [
+   54.917,
+   11.385
+  ],
+  "dmi_kragero": [
+   58.812,
+   9.484
+  ],
+  "dmi_kramnitse": [
+   54.7,
+   11.247
+  ],
+  "dmi_kristianopel": [
+   56.2347,
+   16.0905
+  ],
+  "dmi_kristiansand": [
+   58.1,
+   8.0
+  ],
+  "dmi_krsferie": [
+   58.06,
+   8.14
+  ],
+  "dmi_kuivastu": [
+   58.546,
+   23.45158
+  ],
+  "dmi_kulhuse": [
+   55.936,
+   11.89
+  ],
+  "dmi_kungshamn": [
+   58.3507,
+   11.2773
+  ],
+  "dmi_kurkse": [
+   59.4,
+   24.0
+  ],
+  "dmi_kylmapihlaja": [
+   61.12673,
+   21.23115
+  ],
+  "dmi_kyndbyhuse": [
+   55.815,
+   11.87
+  ],
+  "dmi_kyrkbacken": [
+   55.9085,
+   12.665
+  ],
+  "dmi_laitakari": [
+   61.34581,
+   21.54532
+  ],
+  "dmi_landskrona": [
+   55.88,
+   12.784
+  ],
+  "dmi_landsort": [
+   58.7547,
+   17.8445
+  ],
+  "dmi_langesund": [
+   58.946,
+   9.871
+  ],
+  "dmi_langoe": [
+   54.8274,
+   11.0179
+  ],
+  "dmi_langoer": [
+   55.945,
+   10.66
+  ],
+  "dmi_langvik": [
+   59.42,
+   18.95
+  ],
+  "dmi_lappohja": [
+   59.7561,
+   23.4864
+  ],
+  "dmi_larvik": [
+   59.02,
+   10.05
+  ],
+  "dmi_leba": [
+   54.79,
+   17.55
+  ],
+  "dmi_leesi": [
+   59.62,
+   25.47
+  ],
+  "dmi_leirvik": [
+   59.77,
+   5.52
+  ],
+  "dmi_lemvig": [
+   56.5897,
+   8.3489
+  ],
+  "dmi_lemvighavn": [
+   56.5563,
+   8.3011
+  ],
+  "dmi_lerberget": [
+   56.1735,
+   12.549
+  ],
+  "dmi_lergrav": [
+   54.7517,
+   11.8754
+  ],
+  "dmi_lerhamn": [
+   56.257,
+   12.515
+  ],
+  "dmi_lickershamn": [
+   57.8351,
+   18.5053
+  ],
+  "dmi_lido": [
+   59.739,
+   19.226
+  ],
+  "dmi_liepaja": [
+   56.53,
+   20.92
+  ],
+  "dmi_lillesand": [
+   58.2,
+   8.45
+  ],
+  "dmi_limhamn": [
+   55.583,
+   12.898
+  ],
+  "dmi_linanas": [
+   59.45,
+   18.42
+  ],
+  "dmi_linlo": [
+   60.0646,
+   24.9654
+  ],
+  "dmi_livo": [
+   56.88,
+   9.12
+  ],
+  "dmi_logstor": [
+   56.9703,
+   9.247
+  ],
+  "dmi_lohals": [
+   55.138,
+   10.86
+  ],
+  "dmi_lohusalu": [
+   59.43,
+   24.22
+  ],
+  "dmi_loka": [
+   59.42,
+   18.95
+  ],
+  "dmi_lokanabben": [
+   56.112,
+   15.58
+  ],
+  "dmi_lokholmen": [
+   59.28,
+   18.95
+  ],
+  "dmi_lomma": [
+   55.6757,
+   13.045
+  ],
+  "dmi_lootholma": [
+   60.53267,
+   21.37387
+  ],
+  "dmi_loviisa": [
+   60.1857,
+   26.3744
+  ],
+  "dmi_lovstaviken": [
+   56.856,
+   12.4365
+  ],
+  "dmi_lulea": [
+   65.5,
+   22.37
+  ],
+  "dmi_lundeborg": [
+   55.15,
+   10.815
+  ],
+  "dmi_lykling": [
+   59.7,
+   5.12
+  ],
+  "dmi_lynaes": [
+   55.935,
+   11.865
+  ],
+  "dmi_lyndby": [
+   55.672,
+   11.945
+  ],
+  "dmi_lysekil": [
+   58.264,
+   11.438
+  ],
+  "dmi_maarup": [
+   55.945,
+   10.525
+  ],
+  "dmi_malmon": [
+   58.34487,
+   11.35214
+  ],
+  "dmi_maloy": [
+   62.05,
+   5.1
+  ],
+  "dmi_mandal": [
+   57.97,
+   7.47
+  ],
+  "dmi_margrethe": [
+   55.69,
+   12.64
+  ],
+  "dmi_mariager": [
+   56.66,
+   9.9745
+  ],
+  "dmi_mariehamn": [
+   59.99,
+   19.9
+  ],
+  "dmi_marstal": [
+   54.84,
+   10.555
+  ],
+  "dmi_marstrand": [
+   57.879,
+   11.548
+  ],
+  "dmi_masnedsund": [
+   54.99,
+   11.911
+  ],
+  "dmi_mathilda": [
+   59.737,
+   22.9147
+  ],
+  "dmi_mellerup": [
+   56.5244,
+   10.2261
+  ],
+  "dmi_merikarvia": [
+   61.84794,
+   21.40864
+  ],
+  "dmi_meritulli": [
+   65.0113,
+   25.43491
+  ],
+  "dmi_mersrags": [
+   57.35,
+   23.18
+  ],
+  "dmi_middelfart": [
+   55.5125,
+   9.73
+  ],
+  "dmi_middelfartmarina": [
+   55.5075,
+   9.659
+  ],
+  "dmi_minde": [
+   54.889,
+   9.602
+  ],
+  "dmi_mojakyrkviken": [
+   59.42,
+   18.95
+  ],
+  "dmi_molle": [
+   56.2847,
+   12.4875
+  ],
+  "dmi_mollosund": [
+   58.0695,
+   11.4434
+  ],
+  "dmi_mosede": [
+   55.56,
+   12.31
+  ],
+  "dmi_moss": [
+   59.47,
+   10.62
+  ],
+  "dmi_mullerup": [
+   55.495,
+   11.15
+  ],
+  "dmi_naantali": [
+   60.3786,
+   22.1057
+  ],
+  "dmi_nagu": [
+   60.249,
+   21.8162
+  ],
+  "dmi_nakskov": [
+   54.832,
+   11.116
+  ],
+  "dmi_nappedam": [
+   56.2354,
+   10.4385
+  ],
+  "dmi_nasva": [
+   58.199,
+   22.513
+  ],
+  "dmi_nattaro": [
+   58.9,
+   18.05
+  ],
+  "dmi_nekseloe": [
+   55.775,
+   11.32
+  ],
+  "dmi_nexoe": [
+   55.06,
+   15.2
+  ],
+  "dmi_nibe": [
+   57.0281,
+   9.6419
+  ],
+  "dmi_nida": [
+   55.3,
+   20.93
+  ],
+  "dmi_nivaa": [
+   55.94,
+   12.545
+  ],
+  "dmi_nogersund": [
+   55.9985,
+   14.736
+  ],
+  "dmi_nordhammer": [
+   55.745,
+   11.845
+  ],
+  "dmi_norheimsund": [
+   60.236,
+   6.143
+  ],
+  "dmi_norrasando": [
+   60.113,
+   26.04
+  ],
+  "dmi_norrfallsviken": [
+   62.96,
+   18.56
+  ],
+  "dmi_norrtalje": [
+   59.739,
+   19.226
+  ],
+  "dmi_norsminde": [
+   56.03,
+   10.285
+  ],
+  "dmi_nyborg": [
+   55.284,
+   10.835
+  ],
+  "dmi_nyhamn": [
+   56.2432,
+   12.5302
+  ],
+  "dmi_nykobingmors": [
+   56.78,
+   8.876
+  ],
+  "dmi_nykoebingsj": [
+   55.905,
+   11.69
+  ],
+  "dmi_nynashamn": [
+   58.9,
+   18.05
+  ],
+  "dmi_nyord": [
+   55.037,
+   12.179
+  ],
+  "dmi_nysted": [
+   54.6,
+   11.805
+  ],
+  "dmi_ockero": [
+   57.705,
+   11.694
+  ],
+  "dmi_odda": [
+   60.096,
+   6.545
+  ],
+  "dmi_odden": [
+   55.978,
+   11.378
+  ],
+  "dmi_oddesund": [
+   56.583,
+   8.56
+  ],
+  "dmi_oerndalen": [
+   56.6405,
+   9.841
+  ],
+  "dmi_oestby": [
+   55.757,
+   12.07
+  ],
+  "dmi_oesterhurup": [
+   56.803,
+   10.3
+  ],
+  "dmi_omoe": [
+   55.193,
+   11.155
+  ],
+  "dmi_onsevig": [
+   54.962,
+   11.085
+  ],
+  "dmi_ornobatvarv": [
+   58.99,
+   18.25
+  ],
+  "dmi_ornskoldsvik": [
+   63.23,
+   18.9
+  ],
+  "dmi_oro": [
+   55.752,
+   11.78
+  ],
+  "dmi_orodde": [
+   56.786,
+   8.8733
+  ],
+  "dmi_oslo": [
+   59.9,
+   10.722
+  ],
+  "dmi_osterby": [
+   57.329,
+   11.13
+  ],
+  "dmi_otterup": [
+   55.505,
+   10.53
+  ],
+  "dmi_oygarden": [
+   60.666,
+   4.774
+  ],
+  "dmi_pakkahuone": [
+   60.79765,
+   21.40483
+  ],
+  "dmi_pargas": [
+   60.399,
+   22.2789
+  ],
+  "dmi_parnu": [
+   58.345,
+   24.435
+  ],
+  "dmi_pavilosta": [
+   56.91,
+   21.12
+  ],
+  "dmi_pensar": [
+   60.282,
+   22.0196
+  ],
+  "dmi_peterzens": [
+   60.49608,
+   21.43393
+  ],
+  "dmi_pitehavsbad": [
+   65.21,
+   21.6
+  ],
+  "dmi_piteronnskar": [
+   65.03,
+   21.62
+  ],
+  "dmi_porkkala": [
+   60.0646,
+   24.9654
+  ],
+  "dmi_porvoo": [
+   60.06,
+   25.58
+  ],
+  "dmi_praestoe": [
+   55.13,
+   12.06
+  ],
+  "dmi_predium": [
+   59.7561,
+   23.4864
+  ],
+  "dmi_proevesten": [
+   55.68,
+   12.65
+  ],
+  "dmi_puck": [
+   54.7,
+   18.49
+  ],
+  "dmi_puttes": [
+   60.2201,
+   20.2313
+  ],
+  "dmi_raa": [
+   55.9905,
+   12.7395
+  ],
+  "dmi_rammsjo": [
+   56.378,
+   12.65
+  ],
+  "dmi_ramsmora": [
+   59.42,
+   18.95
+  ],
+  "dmi_ramso": [
+   58.84,
+   11.0849
+  ],
+  "dmi_randers": [
+   56.4625,
+   10.065
+  ],
+  "dmi_rantzau": [
+   55.03,
+   10.549
+  ],
+  "dmi_rauma": [
+   61.13905,
+   21.46546
+  ],
+  "dmi_reersoe": [
+   55.505,
+   11.12
+  ],
+  "dmi_reso": [
+   58.78,
+   11.09
+  ],
+  "dmi_revsudde": [
+   56.7699,
+   16.4999
+  ],
+  "dmi_riddarviken": [
+   59.9,
+   19.26
+  ],
+  "dmi_riga": [
+   57.1,
+   23.95
+  ],
+  "dmi_risor": [
+   58.7,
+   9.3
+  ],
+  "dmi_ristinge": [
+   54.845,
+   10.641
+  ],
+  "dmi_roedby": [
+   54.62,
+   11.365
+  ],
+  "dmi_roedvig": [
+   55.24,
+   12.39
+  ],
+  "dmi_roenne": [
+   55.1,
+   14.69
+  ],
+  "dmi_roesnaes": [
+   55.76,
+   10.94
+  ],
+  "dmi_roja": [
+   57.53,
+   22.85
+  ],
+  "dmi_ronbjerg": [
+   56.892,
+   9.15
+  ],
+  "dmi_ronehamn": [
+   57.1579,
+   18.5077
+  ],
+  "dmi_ronnang": [
+   57.9249,
+   11.5601
+  ],
+  "dmi_roomassaare": [
+   58.199,
+   22.513
+  ],
+  "dmi_roro": [
+   57.7672,
+   11.654
+  ],
+  "dmi_rorvig": [
+   55.946,
+   11.785
+  ],
+  "dmi_rosenvold": [
+   55.668,
+   9.813
+  ],
+  "dmi_roskilde": [
+   55.655,
+   12.078
+  ],
+  "dmi_rosso": [
+   58.84,
+   11.0849
+  ],
+  "dmi_rudkoebing": [
+   54.915,
+   10.665
+  ],
+  "dmi_ruhnu": [
+   57.775,
+   23.29
+  ],
+  "dmi_rumar": [
+   60.1149,
+   21.6844
+  ],
+  "dmi_rungsted": [
+   55.8875,
+   12.56
+  ],
+  "dmi_saaribaari": [
+   60.3878,
+   22.2548
+  ],
+  "dmi_saeby": [
+   57.333,
+   10.575
+  ],
+  "dmi_saelvig": [
+   55.865,
+   10.515
+  ],
+  "dmi_salacgriva": [
+   57.75,
+   24.3
+  ],
+  "dmi_saltholm": [
+   55.665,
+   12.715
+  ],
+  "dmi_salto": [
+   56.16017,
+   15.56832
+  ],
+  "dmi_saltsjobaden": [
+   59.2,
+   18.42
+  ],
+  "dmi_sandefjord": [
+   59.03,
+   10.24
+  ],
+  "dmi_sandhamn": [
+   59.28,
+   18.95
+  ],
+  "dmi_sandhamnblek": [
+   56.072,
+   15.868
+  ],
+  "dmi_sandholm": [
+   59.8936,
+   21.788
+  ],
+  "dmi_sandvik": [
+   57.073,
+   16.64
+  ],
+  "dmi_sattmark": [
+   60.2905,
+   22.3056
+  ],
+  "dmi_segelinge": [
+   60.2155,
+   20.7111
+  ],
+  "dmi_sejero": [
+   55.875,
+   11.14
+  ],
+  "dmi_selje": [
+   62.05,
+   5.1
+  ],
+  "dmi_sfrihavn": [
+   55.705,
+   12.61
+  ],
+  "dmi_siarofortet": [
+   59.45,
+   18.62
+  ],
+  "dmi_signilskar": [
+   60.1875,
+   19.36
+  ],
+  "dmi_silda": [
+   62.05,
+   5.1
+  ],
+  "dmi_sillerslev": [
+   56.6722,
+   8.7363
+  ],
+  "dmi_simrishamn": [
+   55.559,
+   14.375
+  ],
+  "dmi_sirevag": [
+   58.49,
+   5.76
+  ],
+  "dmi_skaare": [
+   55.365,
+   13.056
+  ],
+  "dmi_skaelskoer": [
+   55.2555,
+   11.236
+  ],
+  "dmi_skaerbaek": [
+   55.5017,
+   9.61
+  ],
+  "dmi_skagen": [
+   57.71,
+   10.615
+  ],
+  "dmi_skallkroken": [
+   56.72,
+   12.623
+  ],
+  "dmi_skaloe": [
+   54.957,
+   11.35
+  ],
+  "dmi_skanoer": [
+   55.42,
+   12.8
+  ],
+  "dmi_skarhamn": [
+   57.9884,
+   11.5159
+  ],
+  "dmi_skaroe": [
+   55.0135,
+   10.474
+  ],
+  "dmi_skive": [
+   56.6,
+   9.072
+  ],
+  "dmi_skjaerhalden": [
+   59.0,
+   11.05
+  ],
+  "dmi_skovballe": [
+   54.9708,
+   10.525
+  ],
+  "dmi_skovshoved": [
+   55.759,
+   12.62
+  ],
+  "dmi_skudeneshavn": [
+   59.12,
+   5.27
+  ],
+  "dmi_skuldelev": [
+   55.79,
+   12.065
+  ],
+  "dmi_skuru": [
+   59.7561,
+   23.4864
+  ],
+  "dmi_sletten": [
+   55.956,
+   12.548
+  ],
+  "dmi_slite": [
+   57.6943,
+   18.8296
+  ],
+  "dmi_smogen": [
+   58.3528,
+   11.24961
+  ],
+  "dmi_smygehamn": [
+   55.325,
+   13.36
+  ],
+  "dmi_snekkersten": [
+   56.0095,
+   12.601
+  ],
+  "dmi_snogebaek": [
+   55.02,
+   15.175
+  ],
+  "dmi_soeby": [
+   54.96,
+   10.255
+  ],
+  "dmi_soenderballe": [
+   55.1235,
+   9.49
+  ],
+  "dmi_soenderborg": [
+   54.88,
+   9.81
+  ],
+  "dmi_soenderby": [
+   55.725,
+   12.04
+  ],
+  "dmi_solund": [
+   61.108,
+   5.026
+  ],
+  "dmi_solvesborg": [
+   55.98,
+   14.558
+  ],
+  "dmi_son": [
+   59.515,
+   10.633
+  ],
+  "dmi_sopot": [
+   54.44,
+   18.6
+  ],
+  "dmi_sortsoe": [
+   54.918,
+   11.997
+  ],
+  "dmi_soru": [
+   58.68856,
+   22.52065
+  ],
+  "dmi_sottunga": [
+   60.1091,
+   20.6673
+  ],
+  "dmi_spodsbjerg": [
+   54.93,
+   10.88
+  ],
+  "dmi_starno": [
+   56.14264,
+   14.86149
+  ],
+  "dmi_stavanger": [
+   59.0,
+   5.55
+  ],
+  "dmi_stavern": [
+   58.92,
+   10.1
+  ],
+  "dmi_stavreby": [
+   55.0705,
+   12.1618
+  ],
+  "dmi_stege": [
+   54.993,
+   12.24
+  ],
+  "dmi_stenshamn": [
+   56.0445,
+   15.7778
+  ],
+  "dmi_stensjo": [
+   56.79,
+   12.6
+  ],
+  "dmi_stige": [
+   55.47,
+   10.44
+  ],
+  "dmi_stocka": [
+   61.89,
+   17.4
+  ],
+  "dmi_storaror": [
+   56.7699,
+   16.4999
+  ],
+  "dmi_strandby": [
+   57.51,
+   10.524
+  ],
+  "dmi_strib": [
+   55.541,
+   9.752
+  ],
+  "dmi_stromstad": [
+   58.92487,
+   11.09997
+  ],
+  "dmi_struer": [
+   56.504,
+   8.597
+  ],
+  "dmi_strynoe": [
+   54.88169,
+   10.6226
+  ],
+  "dmi_stubbek": [
+   54.897,
+   12.0465
+  ],
+  "dmi_sundby": [
+   55.67,
+   12.655
+  ],
+  "dmi_sundbymors": [
+   56.883,
+   8.6365
+  ],
+  "dmi_sundsvall": [
+   62.37,
+   17.45
+  ],
+  "dmi_suomenlinna": [
+   60.0646,
+   24.9654
+  ],
+  "dmi_svaneke": [
+   55.14,
+   15.18
+  ],
+  "dmi_svanshall": [
+   56.26,
+   12.67
+  ],
+  "dmi_svendborg": [
+   55.03,
+   10.54
+  ],
+  "dmi_svinoe": [
+   55.125,
+   11.69
+  ],
+  "dmi_swinoujscie": [
+   53.96,
+   14.27
+  ],
+  "dmi_taarbaek": [
+   55.786,
+   12.615
+  ],
+  "dmi_taars": [
+   54.873,
+   10.995
+  ],
+  "dmi_taeroe": [
+   54.969,
+   12.08
+  ],
+  "dmi_tallbacka": [
+   60.1857,
+   26.3744
+  ],
+  "dmi_tallinn": [
+   59.48,
+   24.8
+  ],
+  "dmi_tambohus": [
+   56.635,
+   8.603
+  ],
+  "dmi_tammio": [
+   60.3456,
+   27.1461
+  ],
+  "dmi_tanumstrand": [
+   58.6745,
+   11.237
+  ],
+  "dmi_tarno": [
+   56.1215,
+   14.95
+  ],
+  "dmi_tejn": [
+   55.255,
+   14.88
+  ],
+  "dmi_thisted": [
+   56.945,
+   8.7
+  ],
+  "dmi_thorsminde": [
+   56.372,
+   8.105
+  ],
+  "dmi_thyboron": [
+   56.6325,
+   8.298
+  ],
+  "dmi_tilgu": [
+   59.475,
+   24.5
+  ],
+  "dmi_timmernabben": [
+   56.96,
+   16.53
+  ],
+  "dmi_tirmo": [
+   60.113,
+   26.04
+  ],
+  "dmi_tissinghus": [
+   56.706,
+   8.599
+  ],
+  "dmi_tjome": [
+   59.0,
+   10.42
+  ],
+  "dmi_tjornekalv": [
+   57.9249,
+   11.5601
+  ],
+  "dmi_tommersto": [
+   58.06,
+   8.14
+  ],
+  "dmi_torekov": [
+   56.4335,
+   12.617
+  ],
+  "dmi_torhamn": [
+   56.061,
+   15.832
+  ],
+  "dmi_tornio": [
+   65.59698,
+   24.47184
+  ],
+  "dmi_traslovslage": [
+   57.0566,
+   12.2651
+  ],
+  "dmi_triigi": [
+   58.597,
+   22.7237
+  ],
+  "dmi_troense": [
+   55.0362,
+   10.6468
+  ],
+  "dmi_tunoe": [
+   55.937,
+   10.462
+  ],
+  "dmi_turku": [
+   60.3,
+   21.95
+  ],
+  "dmi_tvedestrand": [
+   58.57,
+   8.98
+  ],
+  "dmi_udbyhoj": [
+   56.6069,
+   10.3146
+  ],
+  "dmi_uggelhuse": [
+   56.4732,
+   10.2088
+  ],
+  "dmi_ungskar": [
+   56.032,
+   15.83
+  ],
+  "dmi_urne": [
+   54.965,
+   11.28
+  ],
+  "dmi_ustka": [
+   54.61,
+   16.84
+  ],
+  "dmi_utklippan": [
+   55.958,
+   15.716
+  ],
+  "dmi_uto": [
+   58.99,
+   18.25
+  ],
+  "dmi_utoe": [
+   59.7625,
+   21.3512
+  ],
+  "dmi_vaasa": [
+   63.10302,
+   21.43589
+  ],
+  "dmi_vallisaari": [
+   60.0646,
+   24.9654
+  ],
+  "dmi_vandrarhemsviken": [
+   59.45,
+   18.75
+  ],
+  "dmi_vang": [
+   55.25,
+   14.715
+  ],
+  "dmi_varberg": [
+   57.0915,
+   12.221
+  ],
+  "dmi_varbjerg": [
+   55.58699,
+   9.87301
+  ],
+  "dmi_varese": [
+   58.5785,
+   22.4005
+  ],
+  "dmi_vargata": [
+   60.2373,
+   20.3262
+  ],
+  "dmi_vaxholm": [
+   59.45,
+   18.42
+  ],
+  "dmi_vedbaek": [
+   55.8515,
+   12.577
+  ],
+  "dmi_veddelev": [
+   55.678,
+   12.066
+  ],
+  "dmi_vejbystrand": [
+   56.315,
+   12.745
+  ],
+  "dmi_vejle": [
+   55.698,
+   9.655
+  ],
+  "dmi_vejroe": [
+   55.05,
+   11.275
+  ],
+  "dmi_ven": [
+   55.9035,
+   12.74
+  ],
+  "dmi_venoe": [
+   56.55,
+   8.605
+  ],
+  "dmi_ventspils": [
+   57.42,
+   21.48
+  ],
+  "dmi_verdensende": [
+   54.9207,
+   9.7666
+  ],
+  "dmi_vergi": [
+   59.66,
+   26.1
+  ],
+  "dmi_verket": [
+   59.47,
+   10.62
+  ],
+  "dmi_vesterhavn": [
+   54.9354,
+   11.366
+  ],
+  "dmi_vestero": [
+   57.308,
+   10.892
+  ],
+  "dmi_viinistu": [
+   59.68,
+   25.735
+  ],
+  "dmi_viken": [
+   56.1375,
+   12.578
+  ],
+  "dmi_vikerhavn": [
+   59.02,
+   10.95
+  ],
+  "dmi_vikevag": [
+   59.038,
+   5.581
+  ],
+  "dmi_vikhoeg": [
+   55.7234,
+   12.9546
+  ],
+  "dmi_vilsund": [
+   56.8815,
+   8.634
+  ],
+  "dmi_vindon": [
+   58.2565,
+   11.64
+  ],
+  "dmi_vinga": [
+   57.615,
+   11.68
+  ],
+  "dmi_virksund": [
+   56.61,
+   9.2975
+  ],
+  "dmi_virtsu": [
+   58.546,
+   23.45158
+  ],
+  "dmi_visby": [
+   57.625,
+   18.245
+  ],
+  "dmi_vive": [
+   56.695,
+   10.0465
+  ],
+  "dmi_vordingborg": [
+   54.9905,
+   11.935
+  ],
+  "dmi_vosu": [
+   59.63,
+   25.95
+  ],
+  "dmi_wasahamnen": [
+   59.38,
+   18.35
+  ],
+  "dmi_wifsta": [
+   62.48,
+   17.42
+  ],
+  "dmi_wladyslawowo": [
+   54.82,
+   18.43
+  ],
+  "dmi_ystad": [
+   55.405,
+   13.805
+  ]
+ }
+}

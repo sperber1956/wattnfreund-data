@@ -1,0 +1,2 @@
+eccodes==2.43.0
+copernicusmarine==2.4.1
